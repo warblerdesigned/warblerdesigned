@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="310" viewBox="0 0 900 310" role="img" aria-labelledby="title desc">
+  <title id="title">warblerdesigned</title>
+  <desc id="desc">A little pixel warbler wakes up as the terminal types whoami. warblerdesigned, developer and designer.</desc>
+  <defs>
+    <radialGradient id="night" cx="81%" cy="49%" r="47%" gradientTransform="translate(0 -0.98) scale(1 3)">
+      <stop stop-color="#242044"/>
+      <stop offset=".48" stop-color="#141326"/>
+      <stop offset="1" stop-color="#080b12"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse" x="12" y="5">
+      <path d="M0 30V0H30" fill="none" stroke="#a2a4f4" stroke-opacity=".13"/>
+    </pattern>
+    <linearGradient id="plumage" x1="0" y1="0" x2=".35" y2="1">
+      <stop stop-color="#d5a3ff"/><stop offset=".5" stop-color="#c080ff"/><stop offset="1" stop-color="#9660ef"/>
+    </linearGradient>
+    <linearGradient id="chest" x2="0" y2="1">
+      <stop stop-color="#9bfbff"/><stop offset=".43" stop-color="#37eeff"/><stop offset="1" stop-color="#25bddd"/>
+    </linearGradient>
+    <linearGradient id="meter">
+      <stop stop-color="#c080ff"/><stop offset=".58" stop-color="#c080ff"/>
+      <stop offset=".58" stop-color="#37eeff"/><stop offset="1" stop-color="#37eeff"/>
+    </linearGradient>
+    <pattern id="bars" width="14" height="14" patternUnits="userSpaceOnUse" x="52">
+      <rect x="11" y="0" width="3" height="14" fill="#0c0d18"/>
+    </pattern>
+    <filter id="bloom" x="-30%" y="-75%" width="160%" height="250%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <clipPath id="bands">
+      <path d="M0 130h612v4H0zM0 145h612v9H0zM0 170h612v5H0z"/>
+    </clipPath>
+    <path id="star" d="M-2-9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
+    <path id="corner" d="M0 15V0h15" fill="none" stroke="#63708b" stroke-width="1.5"/>
+    <text id="name" x="52" y="173" font-size="58" font-weight="700" textLength="505" lengthAdjust="spacingAndGlyphs">warblerdesigned</text>
+  </defs>
+  <style>
+    text {font-family:"Cascadia Mono",Consolas,"Liberation Mono",monospace}
+    .violet {fill:#c080ff}
+    .ice {fill:#37eeff}
+    .boot,.slices,.cmd-caret,.chirp,.lid {opacity:0}
+    @media (prefers-reduced-motion:no-preference) {
+      .boot {animation:boot 1.82s both}
+      .two {animation:arrive .13s .32s both}
+      .three {animation:arrive .13s .83s both}
+      .awake {animation:arrive .08s 1.16s both}
+      .sleeping {animation:leave .08s 1.16s both}
+      .bar {transform-origin:52px 0;animation:progress 1.38s steps(6,end) both}
+      .shell {animation:arrive .21s 1.72s both}
+      .type {animation:arrive .01s var(--at) both}
+      .cmd-caret {animation:type 1.04s 1.76s steps(1,end) both}
+      .handle {animation:resolve .48s 2.8s both}
+      .slices {animation:split .44s 2.8s steps(1,end) both}
+      .role {animation:rise .42s 3.20s both}
+      .cursor {animation:blink 1.64s 3.19s steps(1,end) both}
+      .warbler {animation:hop 4.72s both;transform-origin:16px 28px}
+      .lid {animation:eye 4.65s steps(1,end) both}
+      .chirp {animation:sing .64s 3.8s both;transform-origin:625px 131px}
+      .stars {animation:light 4.6s both}
+    }
+    @keyframes arrive {from {opacity:0} to {opacity:1}}
+    @keyframes leave {from {opacity:1} to {opacity:0}}
+    @keyframes rise {from {opacity:0;transform:translateY(7px)} to {opacity:1;transform:none}}
+    @keyframes progress {
+      0% {transform:scaleX(0)} 25% {transform:scaleX(.32)} 49% {transform:scaleX(.57)}
+      67% {transform:scaleX(.63)} 100% {transform:scaleX(1)}
+    }
+    @keyframes boot {
+      0%,85% {opacity:1;transform:none}
+      100% {opacity:0;transform:translateY(-14px)}
+    }
+    @keyframes type {
+      0% {opacity:1;transform:translateX(0)} 16% {transform:translateX(15px)}
+      27% {transform:translateX(30px)} 35% {transform:translateX(45px)}
+      53% {transform:translateX(60px)} 64% {transform:translateX(75px)}
+      77% {transform:translateX(90px)} 100% {opacity:0;transform:translateX(90px)}
+    }
+    @keyframes resolve {
+      0% {opacity:0;transform:translateX(-4px)} 17% {opacity:.96;transform:translateX(3px)}
+      39% {transform:translateX(-2px)} 67%,100% {opacity:1;transform:none}
+    }
+    @keyframes split {
+      0% {opacity:.9;transform:translateX(-12px)} 18% {transform:translateX(8px)}
+      32% {opacity:0} 48% {opacity:.85;transform:translateX(-5px)}
+      68%,100% {opacity:0;transform:none}
+    }
+    @keyframes blink {0%,49%,100% {opacity:1} 26%,78% {opacity:.1}}
+    @keyframes hop {
+      0%,21% {transform:rotate(-5deg) scaleY(.92)}
+      24% {transform:scaleY(.86)}
+      27% {transform:translateY(-2.9px) rotate(3deg)}
+      30% {transform:scaleY(.94)}
+      33%,72% {transform:none}
+      76% {transform:scaleY(.94)}
+      80% {transform:translateY(-1.6px) rotate(4deg)}
+      84% {transform:scaleY(.97)}
+      88%,100% {transform:none}
+    }
+    @keyframes eye {0%,23%,68%,95% {opacity:1} 24%,70%,97%,100% {opacity:0}}
+    @keyframes sing {
+      0% {opacity:0;transform:scale(.6)}
+      26%,60% {opacity:1;transform:translate(-5px,-3px)}
+      100% {opacity:0;transform:translate(-9px,-6px)}
+    }
+    @keyframes light {0%,17% {opacity:.2} 32%,100% {opacity:1} 69% {opacity:.48}}
+  </style>
+
+  <rect width="900" height="310" rx="17" fill="url(#night)"/>
+  <rect width="900" height="310" rx="17" fill="url(#grid)"/>
+  <g opacity=".8">
+    <use xlink:href="#corner" transform="translate(21 21)"/>
+    <use xlink:href="#corner" transform="translate(879 21) scale(-1 1)"/>
+    <use xlink:href="#corner" transform="translate(21 289) scale(1 -1)"/>
+    <use xlink:href="#corner" transform="translate(879 289) scale(-1)"/>
+  </g>
+  <g class="boot" font-size="24" fill="#eef1ff">
+    <text x="52" y="78" font-weight="bold" class="violet">warbler<tspan class="ice"> / boot</tspan></text>
+    <text x="52" y="121"><tspan class="ice">[ok]</tspan> load shell</text>
+    <text x="52" y="157" class="two"><tspan class="ice">[ok]</tspan> mount profile</text>
+    <g class="three">
+      <text x="52" y="193" class="sleeping violet">[..]</text>
+      <text x="52" y="193" class="awake ice">[ok]</text>
+      <text x="124" y="193">wake bird</text>
+    </g>
+    <rect x="52" y="223" width="417" height="12" fill="#272c44"/>
+    <rect class="bar" x="52" y="223" width="417" height="12" fill="url(#meter)"/>
+    <rect x="52" y="223" width="417" height="12" fill="url(#bars)"/>
+  </g>
+  <g class="shell" font-size="25" font-weight="600">
+    <text x="52" y="99" class="ice" textLength="135" lengthAdjust="spacingAndGlyphs">~/profile</text>
+    <path d="M203 82l7 9-7 9h6l7-9-7-9z" class="violet"/>
+    <text y="99" fill="#e9edff"><tspan x="230" class="type" style="--at:1.926s">w</tspan><tspan x="245" class="type" style="--at:2.041s">h</tspan><tspan x="260" class="type" style="--at:2.124s">o</tspan><tspan x="275" class="type" style="--at:2.311s">a</tspan><tspan x="290" class="type" style="--at:2.426s">m</tspan><tspan x="305" class="type" style="--at:2.561s">i</tspan></text>
+    <rect class="cmd-caret ice" x="232" y="79" width="10" height="23"/>
+  </g>
+  <g class="handle">
+    <use xlink:href="#name" class="violet" opacity=".35" filter="url(#bloom)"/>
+    <use xlink:href="#name" class="violet"/>
+    <g class="slices" clip-path="url(#bands)">
+      <use xlink:href="#name" x="-5" class="ice"/>
+      <use xlink:href="#name" x="1" fill="#dfbdff"/>
+    </g>
+    <rect class="cursor ice" x="567" y="133" width="19" height="42"/>
+  </g>
+  <text class="role" x="54" y="229" font-size="25" font-weight="600" fill="#b0bcd3">developer <tspan class="ice">//</tspan> designer</text>
+
+  <g class="stars">
+    <path class="ice" opacity=".46" d="M601 47h3v3h-3zM841 123h3v3h-3zM622 240h2v2h-2zM730 264h3v3h-3zM524 63h2v2h-2zM790 166h2v2h-2zM844 249h2v2h-2z"/>
+    <path class="violet" opacity=".5" d="M765 42h2v2h-2zM673 66h3v3h-3zM812 207h3v3h-3zM554 266h2v2h-2zM642 185h2v2h-2zM843 72h3v3h-3z"/>
+    <use xlink:href="#star" class="ice" transform="translate(626 90) scale(1.06)"/>
+    <use xlink:href="#star" class="ice" transform="translate(785 80) scale(.88)" opacity=".77"/>
+    <use xlink:href="#star" class="violet" transform="translate(802 63) scale(.55)"/>
+    <use xlink:href="#star" class="ice" transform="translate(835 152) scale(.47)" opacity=".65"/>
+  </g>
+  <g class="chirp" fill="none" stroke="#90f7ff" stroke-width="4">
+    <path d="M624 129l-8-8m6 16h-14m17 7-9 6"/>
+  </g>
+  <g transform="translate(626 66) scale(5.55)">
+    <path class="ice" d="M3 28h20v1H3zm20-1h8v1h-8zm8-1h5v1h-5zm-3 3h2v1h-2z"/>
+    <g class="warbler">
+      <path class="ice" d="M14 24h2v3h-1v1h-3v-1h2zm6 0h2v3h-1v1h-3v-1h2z"/>
+      <path fill="url(#plumage)" d="M11 5h7v1h2v2h2v4h2v2h2v2h2v2h2v2h3v2h3v2h3v2h-6v-1h-3v-1h-4v-1h-2v1h-3v1h-7v-1h-3v-2H9v-2H8v-4h1v-3H8V9h1V7h2z"/>
+      <path fill="url(#chest)" d="M10 8h5V7h3v1h-2v1h-5v2H8V9h2zM7 11H4v1H2v1h6v-2zM8 14h5v-1h3v-1h2v2h-2v2h-2v3h1v2h3v2h4v1h-2v1h-6v-1h-3v-2H9v-2H8v-4h1v-1H8z"/>
+      <path fill="#080b12" d="M10 10h6v2h-2v1h-4zm8 5h5v1h2v2h2v2h2v1h-6v-1h-3v-1h-2v-1h-1v-2h1zm9 7h4v1h3v1h-4v-1h-3z"/>
+      <path class="ice" d="M11 10h1v1h-1zm7 6h3v1h2v1h-3v-1h-2zm5 2h2v1h-2z"/>
+      <path fill="#744a9e" d="M22 13h2v2h-2zM13 21h2v1h-2zm3 2h3v1h-3zM33 23h2v1h-2z"/>
+      <path class="lid" fill="#c080ff" d="M10 10h6v1h-6zm0 2h4v1h-4z"/>
+    </g>
+  </g>
+</svg>
